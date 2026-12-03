@@ -1,0 +1,47 @@
+#student-card {
+    width: 320px;
+    padding: 20px;
+    border: 2px solid #333;
+    margin: 40px auto;
+    background-color: #f2f2f2;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.student-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #333;
+    margin-bottom: 12px;
+}
+
+.student-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.student-info {
+    font-size: 15px;
+    color: #555;
+    margin: 6px 0;
+}
+
+.profile-btn {
+    padding: 8px 16px;
+    border: 1px solid #000;
+    margin-top: 15px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.profile-btn:hover {
+    background-color: #e2e8f0;
+}
+```[cite: 15]
+
+*(Note: Save your uploaded photo in the same folder as `profile.jpg`, or update the `src="profile.jpg"` attribute in `index.html` to match your actual image filename).*
